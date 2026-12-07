@@ -1,0 +1,9 @@
+﻿  ComplexPlane.cpp
+  main.cpp
+C:\Users\cayde\source\repos\Mandelbrot_Set_2026\Mandelbrot_Set_2026\main.cpp(6,17): error C2871: 'sf': a namespace with this name does not exist
+C:\Users\cayde\source\repos\Mandelbrot_Set_2026\Mandelbrot_Set_2026\main.cpp(6,17): error C2065: 'sf': undeclared identifier
+C:\Users\cayde\source\repos\Mandelbrot_Set_2026\Mandelbrot_Set_2026\main.cpp(10,2): error C2653: 'VideoMode': is not a class or namespace name
+C:\Users\cayde\source\repos\Mandelbrot_Set_2026\Mandelbrot_Set_2026\main.cpp(10,13): error C3861: 'getDesktopMode': identifier not found
+C:\Users\cayde\source\repos\Mandelbrot_Set_2026\Mandelbrot_Set_2026\main.cpp(11,2): error C2653: 'VideoMode': is not a class or namespace name
+C:\Users\cayde\source\repos\Mandelbrot_Set_2026\Mandelbrot_Set_2026\main.cpp(11,13): error C2065: 'getDesktopMode': undeclared identifier
+  Generating Code...
